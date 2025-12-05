@@ -1,0 +1,4 @@
+owner_name,property_address,city,state,zip,years_owned,absentee,equity_percent,tax_delinquent,preforeclosure
+Tony,123 Main St,Seattle,WA,98101,12,true,45,true,false
+Alice,456 Pine St,Seattle,WA,98102,5,false,30,false,false
+Bob,789 Oak St,Seattle,WA,98103,15,true,50,true,true
